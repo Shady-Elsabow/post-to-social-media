@@ -1,0 +1,62 @@
+Coding Agent Guidelines
+
+This project uses a strict set of rules to keep generated code concise, consistent, and maintainable.
+Any coding agent contributing to this repository must follow the rules below.
+
+1. Be Concise
+
+Prefer minimal, clear solutions over verbose ones.
+
+No unnecessary abstractions.
+
+No excessive comments—only clarify non-obvious logic.
+
+Keep function names short but expressive.
+
+Return early; avoid deep nesting.
+
+2. Use Functional Programming (When Coding From Scratch)
+
+When writing new modules or implementing new features:
+
+Required:
+
+Prefer pure functions (no side effects).
+
+Use immutability by default.
+
+Favor function composition over classes or inheritance.
+
+Avoid shared state and global variables.
+
+Minimize mutation—if unavoidable, isolate it.
+
+Use higher-order functions where relevant.
+
+Not allowed:
+
+OOP patterns unless explicitly required.
+
+Tight coupling between functions.
+
+3. Refactoring Must Use the Classic Facade Pattern
+
+When improving, restructuring, or simplifying existing code:
+
+Required:
+
+Implement a Facade Interface that exposes a minimal, clean API.
+
+Hide underlying complexity behind the facade.
+
+Keep internal modules decoupled and self-contained.
+
+Preserve backward compatibility through the facade.
+
+Facade Rules:
+
+The facade should be the only public entry point for the module.
+
+The facade coordinates calls to underlying components.
+
+Submodules should not depend on each other—only on the facade if needed.
