@@ -1,0 +1,13 @@
+dashnoard:
+https://www.facebook.com/professional_dashboard/?locale=ar_AR 
+
+meta for developers:
+https://developers.facebook.com/
+
+
+getting short access token
+https://developers.facebook.com/tools/explorer/
+
+
+getting long access token
+python get_long_lived_token.py
