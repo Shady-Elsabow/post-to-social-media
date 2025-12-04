@@ -9,5 +9,3 @@ getting short access token
 https://developers.facebook.com/tools/explorer/
 
 
-getting long access token
-python get_long_lived_token.py
