@@ -4,24 +4,26 @@ This project uses a strict set of rules to keep generated code concise, consiste
 Any coding agent contributing to this repository must follow the rules below.
 
 1. Be Concise
+d
 
 Prefer minimal, clear solutions over verbose ones.
 
 No unnecessary abstractions.
 
+dont write comments in the code, unless for very comlex functions
 No excessive comments—only clarify non-obvious logic.
 
 Keep function names short but expressive.
 
 Return early; avoid deep nesting.
 
-2. Use Functional Programming (When Coding From Scratch)
+2. Use OOP (When Coding From Scratch)
 
 When writing new modules or implementing new features:
 
 Required:
 
-Prefer pure functions (no side effects).
+Prefer FACADE pattterns (no side effects).
 
 Use immutability by default.
 
@@ -35,7 +37,6 @@ Use higher-order functions where relevant.
 
 Not allowed:
 
-OOP patterns unless explicitly required.
 
 Tight coupling between functions.
 
