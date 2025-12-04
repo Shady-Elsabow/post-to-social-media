@@ -60,3 +60,6 @@ The facade should be the only public entry point for the module.
 The facade coordinates calls to underlying components.
 
 Submodules should not depend on each other—only on the facade if needed.
+
+use dependency injection dont create a miss
+try as possible as you can to handle every part in its module and then enject it and the call must be simple as possible as you can.
