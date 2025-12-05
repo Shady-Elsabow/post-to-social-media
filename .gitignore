@@ -16,6 +16,6 @@ ENV/
 *.jpeg
 *.png
 *.gif
-
+*.pdf
 # Instagram session files
 *.json
